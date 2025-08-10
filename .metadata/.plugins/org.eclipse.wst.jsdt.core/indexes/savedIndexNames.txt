@@ -1,0 +1,7 @@
+INDEX VERSION 1.3+D:\Majorproject-2024\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+4271286308.index
+1775283956.index
+1964855627.index
+1038010838.index
+661997145.index
+3061178809.index
